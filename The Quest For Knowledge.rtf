@@ -1,0 +1,919 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red212\green212\blue212;\red113\green192\blue131;
+\red167\green197\blue152;\red109\green115\blue120;\red183\green111\blue247;\red54\green192\blue160;\red246\green124\blue48;
+}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c86275\c86275\c86275;\cssrgb\c50588\c78824\c58431;
+\cssrgb\c70980\c80784\c65882;\cssrgb\c50196\c52549\c54510;\cssrgb\c77255\c54118\c97647;\cssrgb\c23922\c78824\c69020;\cssrgb\c98039\c56471\c24314;
+}
+\margl1440\margr1440\vieww33700\viewh18460\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "en"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 The Quest For Knowledge\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 body\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf9 \strokec9 'Inter'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #1a202c\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #e2e8f0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .font-game\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf9 \strokec9 'Press Start 2P'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 cursive\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .card\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #2d3748\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #4a5568\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 1rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 -3px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0.3\cf7 \strokec7 )\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf10 \strokec10 6px\cf5 \strokec5  \cf10 \strokec10 -2px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0.2\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .avatar-card\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 transform\cf5 \strokec5  \cf10 \strokec10 0.2s\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 box-shadow\cf5 \strokec5  \cf10 \strokec10 0.2s\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 border-color\cf5 \strokec5  \cf10 \strokec10 0.2s\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .avatar-card.selected\cf8 \strokec8 ,\cf5 \strokec5  \cf2 \strokec2 .avatar-card:hover\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 -5px\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.05\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-color:\cf5 \strokec5  #4c51bf\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 76\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 81\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 191\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 0.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 0.75rem\cf5 \strokec5  \cf10 \strokec10 1.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf10 \strokec10 600\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn:hover:not\cf5 \strokec5 (\cf2 \strokec2 :disabled\cf5 \strokec5 ) \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 -2px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf10 \strokec10 8px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0.3\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn:disabled\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0.7\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 not-allowed\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-primary\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #4c51bf\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #3c419f\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-primary:active\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 2px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #3c419f\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-secondary\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #dd6b20\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #c05621\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-secondary:active\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3              \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 2px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #c05621\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-option\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #4a5568\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #2d3748\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #e2e8f0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 left\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-option:hover:not\cf5 \strokec5 (\cf2 \strokec2 :disabled\cf5 \strokec5 ) \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #5a6578\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-option.correct\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #38a169\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom-color:\cf5 \strokec5  #2f855a\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .btn-option.incorrect\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #e53e3e\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom-color:\cf5 \strokec5  #c53030\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .progress-bar-container\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #4a5568\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 9999px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 1.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #2d3748\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .progress-bar\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 width\cf5 \strokec5  \cf10 \strokec10 0.5s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .health-bar\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #48bb78\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .monster-health-bar\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #e53e3e\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .feedback\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 0.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 1rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.1rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf10 \strokec10 600\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 opacity\cf5 \strokec5  \cf10 \strokec10 0.3s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .feedback.show\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3              \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .feedback.correct\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #2f855a\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #c6f6d5\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .feedback.incorrect\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #c53030\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #fed7d7\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .character\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 transform\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 opacity\cf5 \strokec5  \cf10 \strokec10 0.5s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 idle-bob\cf5 \strokec5  \cf10 \strokec10 2.5s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf5 \strokec5  \cf7 \strokec7 infinite\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .character-sprite\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 96px\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 /* h-24 */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 96px\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 /* w-24 */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 object-fit:\cf5 \strokec5  \cf7 \strokec7 contain\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #monster-sprite.character\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation-delay:\cf5 \strokec5  \cf10 \strokec10 1.25s\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .shake\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 shake\cf5 \strokec5  \cf10 \strokec10 0.5s\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .explode\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 explode\cf5 \strokec5  \cf10 \strokec10 0.5s\cf5 \strokec5  \cf7 \strokec7 steps(\cf10 \strokec10 8\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 end)\cf5 \strokec5  \cf7 \strokec7 forwards\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 idle-bob\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 0%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 100%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 0\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 50%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 -10px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 shake\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 0%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 100%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateX(\cf10 \strokec10 0\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 10%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 30%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 50%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 70%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 90%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateX(\cf10 \strokec10 -5px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 20%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 40%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 60%\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 80%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateX(\cf10 \strokec10 5px\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 explode\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 0%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 100%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 2.5\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 360deg\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .fireball\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 image-rendering:\cf5 \strokec5  \cf7 \strokec7 pixelated\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #fff\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ffeb3b\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ffeb3b\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ffeb3b\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ffeb3b\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ff9800\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ff9800\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 -10px\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ff9800\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #ff9800\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 -20px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #e53e3e\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 -20px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #e53e3e\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #e53e3e\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  #e53e3e\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 fire-flicker-8bit\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 infinite\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 fire-flicker-8bit\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 0%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 50%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.6\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf10 \strokec10 100%\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .player-fireball-animation\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 move-right\cf5 \strokec5  \cf10 \strokec10 0.7s\cf5 \strokec5  \cf7 \strokec7 ease-in\cf5 \strokec5  \cf7 \strokec7 forwards\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 fire-flicker-8bit\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 infinite\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .monster-fireball-animation\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 move-left\cf5 \strokec5  \cf10 \strokec10 0.7s\cf5 \strokec5  \cf7 \strokec7 ease-in\cf5 \strokec5  \cf7 \strokec7 forwards\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 fire-flicker-8bit\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 infinite\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 move-right\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 from\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 20%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 40%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 to\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 80%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 40%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 0.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 move-left\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 from\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 right:\cf5 \strokec5  \cf10 \strokec10 20%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 40%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 to\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 right:\cf5 \strokec5  \cf10 \strokec10 80%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 40%\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 0.5\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .loader\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-top-color:\cf5 \strokec5  #4c51bf\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 animation:\cf5 \strokec5  \cf7 \strokec7 spin\cf5 \strokec5  \cf10 \strokec10 1s\cf5 \strokec5  \cf7 \strokec7 linear\cf5 \strokec5  \cf7 \strokec7 infinite\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 @keyframes\cf5 \strokec5  \cf7 \strokec7 spin\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf7 \strokec7 to\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 360deg\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #end-screen.victory-bg\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-size:\cf5 \strokec5  \cf7 \strokec7 cover\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-position:\cf5 \strokec5  \cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #end-screen.victory-bg::before\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 content:\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 right:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 bottom:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 45\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 55\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 72\cf8 \strokec8 ,\cf5 \strokec5  \cf10 \strokec10 0.7\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 /* bg-gray-800 with 70% opacity */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 1rem\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 /* same as .card */\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #end-screen\cf5 \strokec5  \cf2 \strokec2 .victory-content\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 10\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf11 \strokec11 /* Player sprite facing left */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #player-sprite\cf5 \strokec5  \cf2 \strokec2 svg\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scaleX(\cf10 \strokec10 -1\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 body\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "min-h-screen flex items-center justify-center p-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "game-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-full max-w-4xl mx-auto"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 <!-- Start Screen -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "start-screen"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "card p-8 text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-game text-3xl md:text-5xl text-blue-300 mb-4"\cf6 \strokec6 >\cf5 \strokec5 The Quest For Knowledge\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg text-gray-300 mb-8"\cf6 \strokec6 >\cf5 \strokec5 Upload your PDF study guide to begin your adventure!\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-700 rounded-lg shadow-inner p-6 mb-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-left max-w-sm mx-auto mb-6"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "character-name-input"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block mb-2 text-sm font-medium text-gray-300"\cf6 \strokec6 >\cf5 \strokec5 Enter Your Hero's Name:\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "character-name-input"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-800 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "Dr. Cool"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "file"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "pdf-upload"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden"\cf5 \strokec5  \cf4 \strokec4 accept\cf6 \strokec6 =\cf7 \strokec7 ".pdf"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "pdf-upload"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "upload-label"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-primary cursor-pointer inline-flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-6 h-6 mr-2"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "none"\cf5 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 24 24"\cf5 \strokec5  \cf4 \strokec4 xmlns\cf6 \strokec6 =\cf7 \strokec7 "http://www.w3.org/2000/svg"\cf6 \strokec6 ><\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf7 \strokec7 "2"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"\cf6 \strokec6 ></\cf2 \strokec2 path\cf6 \strokec6 ></\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         Select PDF File\cb1 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "file-name"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-4 text-gray-400"\cf6 \strokec6 >\cf5 \strokec5 No file selected.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center mt-6"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "generate-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-primary font-game text-xl"\cf5 \strokec5  \cf4 \strokec4 disabled\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         Start Quest\cb1 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "status-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center my-4 hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center justify-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "loader ease-linear rounded-full border-4 border-t-4 border-gray-500 h-12 w-12 mr-3"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "status-message"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-medium text-gray-300"\cf6 \strokec6 ></\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "error-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-red-900 border border-red-700 text-red-300 px-4 py-3 rounded-lg relative my-4 hidden"\cf5 \strokec5  \cf4 \strokec4 role\cf6 \strokec6 =\cf7 \strokec7 "alert"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 strong\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-bold"\cf6 \strokec6 >\cf5 \strokec5 Error:\cf6 \strokec6 </\cf2 \strokec2 strong\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "error-message"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block sm:inline"\cf6 \strokec6 ></\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 <!-- Main Game Screen -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "game-screen"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex justify-between items-center mb-4 text-lg"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-bold"\cf6 \strokec6 >\cf5 \strokec5 Score: \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "score"\cf6 \strokec6 >\cf5 \strokec5 0\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "level-counter"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-game text-blue-300"\cf6 \strokec6 >\cf5 \strokec5 Level: 1 | Question: 1 / 10\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "combat-scene"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-6 relative"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "projectile-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-full pointer-events-none z-10"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex justify-between items-end"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-1/3 text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "player-sprite"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "character h-24 w-24 mx-auto"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "player-name"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-bold text-lg mt-2"\cf6 \strokec6 >\cf5 \strokec5 The Hero\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar-container mt-1"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "player-health-bar"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar health-bar h-full"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "width: 100%;"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-game text-4xl text-red-400"\cf6 \strokec6 >\cf5 \strokec5 VS\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "w-1/3 text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "monster-sprite-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-24 w-24 mx-auto"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                              \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "monster-sprite"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "character h-full w-full"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 h3\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "monster-name"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-bold text-lg mt-2"\cf6 \strokec6 >\cf5 \strokec5 Monster\cf6 \strokec6 </\cf2 \strokec2 h3\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar-container mt-1"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "monster-health-bar"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar monster-health-bar h-full"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "width: 100%;"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "question-card"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "card p-6 md:p-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "question-loader"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center justify-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "loader ease-linear rounded-full border-4 border-t-4 border-gray-500 h-12 w-12 mr-3"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-medium text-gray-300"\cf6 \strokec6 >\cf5 \strokec5 Forging questions for Level \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "loading-level"\cf6 \strokec6 >\cf5 \strokec5 1\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 ...\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "question-content"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "question-text"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl md:text-2xl font-semibold mb-6"\cf6 \strokec6 ></\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "options-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 md:grid-cols-2 gap-4"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "feedback-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-6 text-center h-16"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center mt-6 flex justify-center space-x-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "next-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-primary hidden w-1/2 font-game"\cf6 \strokec6 >\cf5 \strokec5 Next Question\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "skip-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-secondary hidden w-1/2 font-game"\cf6 \strokec6 >\cf5 \strokec5 Skip (Heal)\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3              \cf11 \strokec11 <!-- Pre-load Progress Bar -->\cf5 \cb1 \strokec5 \
+\cb3              \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "preload-container"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden fixed bottom-4 right-4 w-full max-w-xs card bg-gray-800 p-3 text-sm z-50"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "preload-text"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-center mb-1 text-gray-300 font-game text-xs"\cf6 \strokec6 >\cf5 \strokec5 Preparing Next Level...\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar-container h-4 bg-gray-900"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "preload-bar"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "progress-bar bg-purple-600 h-full"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "width: 0%; transition: width 1s linear;"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 <!-- Level Complete Screen -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "level-complete-screen"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden card p-8 text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3              \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "level-complete-title"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-game text-3xl md:text-5xl text-green-400 mb-4"\cf6 \strokec6 >\cf5 \strokec5 Level 1 Complete!\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3              \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg text-gray-300 mb-8"\cf6 \strokec6 >\cf5 \strokec5 You've bested the beast! Your knowledge grows stronger.\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3              \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl mb-8"\cf6 \strokec6 >\cf5 \strokec5 Health has been partially restored!\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3              \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "next-level-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-primary font-game text-2xl"\cf6 \strokec6 >\cf5 \strokec5 Proceed to Next Level\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 <!-- End Screen -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "end-screen"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden card p-8 text-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "victory-content"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "end-title"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-game text-3xl md:text-5xl text-blue-300 mb-4"\cf6 \strokec6 >\cf5 \strokec5 Quest Complete!\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "end-message"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg text-gray-300 mb-8"\cf6 \strokec6 ></\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl mb-4"\cf6 \strokec6 >\cf5 \strokec5 Your Final Score:\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "end-score"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-6xl font-bold text-yellow-300 mb-8"\cf6 \strokec6 ></\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "restart-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "btn btn-primary font-game text-2xl"\cf6 \strokec6 >\cf5 \strokec5 PLAY AGAIN\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf11 \strokec11 // PDF.js worker configuration\cf5 \cb1 \strokec5 \
+\cb3         pdfjsLib\cf8 \strokec8 .\cf13 \strokec13 GlobalWorkerOptions\cf8 \strokec8 .\cf5 \strokec5 workerSrc \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.worker.min.js`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 // DOM Elements\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  screens \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             start\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'start-screen'\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3             characterSelection\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 // Removed\cf5 \cb1 \strokec5 \
+\cb3             game\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'game-screen'\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3             levelComplete\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'level-complete-screen'\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3             end\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'end-screen'\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  pdfUpload \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'pdf-upload'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  uploadLabel \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'upload-label'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  fileNameDisplay \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'file-name'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  characterNameInput \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'character-name-input'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  generateBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'generate-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  statusContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'status-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  statusMessage \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'status-message'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  errorContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'error-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  errorMessage \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'error-message'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  scoreDisplay \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'score'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  levelCounter \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'level-counter'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  playerSprite \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'player-sprite'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  playerNameEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'player-name'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  playerHealthBar \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'player-health-bar'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  monsterSpriteContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'monster-sprite-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  monsterSpriteEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'monster-sprite'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  monsterNameEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'monster-name'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  monsterHealthBar \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'monster-health-bar'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  questionLoader \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'question-loader'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  loadingLevel \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'loading-level'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  questionContent \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'question-content'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  questionText \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'question-text'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  optionsContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'options-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  feedbackContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'feedback-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  nextBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'next-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  skipBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'skip-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  levelCompleteTitle \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'level-complete-title'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  nextLevelBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'next-level-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  endScreen \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'end-screen'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  endTitle \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'end-title'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  endMessage \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'end-message'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  endScore \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'end-score'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  restartBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'restart-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  projectileContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'projectile-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  preloadContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'preload-container'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  preloadText \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'preload-text'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  preloadBar \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'preload-bar'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Game State\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  pdfSections \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 [];\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  gameQuestions \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 [];\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  questionCache \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\};\cf5 \strokec5  \cf11 \strokec11 // Cache for pre-loaded questions\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  currentLevel \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  currentQuestionIndex \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  score \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  characterName \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "Dr. Cool"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  \cf13 \strokec13 MAX_PLAYER_HEALTH\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 375\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  playerHealth \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 MAX_PLAYER_HEALTH\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  \cf13 \strokec13 MAX_MONSTER_HEALTH\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  monsterHealth \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 MAX_MONSTER_HEALTH\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  selectedAvatar \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  themedMonsters \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  \cf13 \strokec13 TOTAL_LEVELS\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  incorrectAttempts \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // Assets\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  avatars \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 [\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \{\cf5 \strokec5  \cb1 \
+\cb3                 name\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "Dr. Cool"\cf8 \strokec8 ,\cf5 \strokec5  \cf11 \strokec11 // This is just an internal identifier now\cf5 \cb1 \strokec5 \
+\cb3                 theme\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "medical"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 spriteSVG\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9                     <!-- Head --><rect x="35" y="15" width="30" height="30" fill="#a0522d"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Hair --><path d="M35 15 C 25 10, 25 30, 35 30 H 65 C 75 30, 75 10, 65 15 Z" fill="#4a2c2a"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Beard --><path d="M35 45 Q 50 60 65 45 V 50 H 35 Z" fill="#4a2c2a"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Mouth --><rect x="42" y="40" width="16" height="4" fill="black"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Eye Patch --><path d="M50 25 A 8 8 0 1 1 50.1 25 Z" fill="#00ffff"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Goggles line --><path d="M50 25 L 50 35" stroke="#00ffff" stroke-width="2"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Syringe --><rect x="15" y="30" width="8" height="30" fill="#a0aec0"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <rect x="18" y="32" width="2" height="25" fill="#e2e8f0"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <circle cx="19" cy="31" r="2" fill="#2d3748"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <circle cx="19" cy="30" r="4" fill="#6ee7b7" opacity="0.8"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <circle cx="10" cy="50" r="3" fill="#6ee7b7" opacity="0.8"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <circle cx="28" cy="25" r="3" fill="#6ee7b7" opacity="0.8"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Tablet --><rect x="65" y="40" width="25" height="40" fill="#2d3748" rx="5"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <path d="M72 45 Q 70 55 78 55 Q 80 65 72 65" stroke="#6ee7b7" stroke-width="2" fill="none"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <path d="M75 50 Q 73 60 81 60 Q 83 70 75 70" stroke="#6ee7b7" stroke-width="2" fill="none"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Lab Coat --><rect x="30" y="50" width="40" height="45" fill="white"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <path d="M30 50 L 30 70 A 5 5 0 0 0 35 75 L 35 95 H 65 L 65 75 A 5 5 0 0 0 70 70 L 70 50 Z" fill="none" stroke="#e2e8f0" stroke-width="2"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Tie --><polygon points="45,55 55,55 50,65" fill="red"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Shirt --><rect x="40" y="50" width="20" height="10" fill="#3182ce"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Arms (simplifed for pixel art style) --><rect x="15" y="50" width="15" height="10" fill="white"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <rect x="70" y="50" width="15" height="10" fill="white"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Hands (simplifed, gloved) --><circle cx="15" cy="55" r="5" fill="#4299e1"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <circle cx="85" cy="55" r="5" fill="#4299e1"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <!-- Legs --><rect x="40" y="95" width="8" height="10" fill="#2d3748"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     <rect x="52" y="95" width="8" height="10" fill="#2d3748"/>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                 </svg>`\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  monsterData \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 "medical"\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cb1 \
+\cb3                 names\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf9 \strokec9 "Vial Fiend"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Rogue Researcher"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Toxic Slime"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Anatomic Aberration"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Mutagenic Sprout"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Plague Captain"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Bio-Golem"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Blood Count"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Grim Surgeon"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "Arachnid Virus"\cf8 \strokec8 ],\cf5 \strokec5  \cb1 \
+\cb3                 sprites\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // HAC (Octopus monster)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><path d="M50 30 C 20 30, 20 70, 50 70 C 80 70, 80 30, 50 30 Z" fill="#8B5CF6"/><circle cx="40" cy="45" r="5" fill="white"/><circle cx="60" cy="45" r="5" fill="white"/><path d="M30 60 Q 20 80 30 90 M40 65 Q 35 85 40 95 M50 68 Q 50 90 50 98 M60 65 Q 65 85 60 95 M70 60 Q 80 80 70 90" stroke="#7C3AED" stroke-width="4" fill="none"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // FOREAD (Evil scientist)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><rect x="30" y="50" width="40" height="40" fill="#E5E7EB"/><rect x="25" y="20" width="50" height="30" fill="#D1D5DB"/><path d="M30 20 h40 v-10 h-40 Z" fill="white"/><circle cx="40" cy="35" r="3" fill="black"/><circle cx="60" cy="35" r="3" fill="black"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // ADEC (Green blob)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><path d="M20 80 C 20 40, 80 40, 80 80" fill="#22C55E"/><circle cx="40" cy="60" r="5" fill="white"/><circle cx="60" cy="60" r="5" fill="white"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // LIFT (Skeleton)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><rect x="40" y="10" width="20" height="20" rx="10" fill="white"/><rect x="30" y="30" width="40" height="40" fill="none" stroke="white" stroke-width="4"/><path d="M35 70 L 35 90 M 65 70 L 65 90 M 30 50 L 10 70 M 70 50 L 90 70" stroke="white" stroke-width="4"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // RAW (Plant monster)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><path d="M50 90 C 20 80, 20 30, 50 20 C 80 30, 80 80, 50 90 Z" fill="#166534"/><circle cx="50" cy="50" r="10" fill="#DC2626"/><path d="M50 20 L 40 10 M 50 20 L 60 10 M 30 40 L 20 30 M 70 40 L 80 30" stroke="#4ADE80" stroke-width="4"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // ATTED (Pirate skeleton)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><rect x="40" y="10" width="20" height="20" rx="10" fill="white"/><rect x="35" y="5" width="30" height="10" fill="black"/><path d="M30 30 L 70 30 L 60 70 L 40 70 Z" fill="#A16207"/><path d="M20 50 L 80 50" stroke="white" stroke-width="3"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // ATTEK (Golem)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><rect x="20" y="20" width="60" height="60" rx="10" fill="#78716C"/><rect x="10" y="30" width="80" height="15" fill="#A8A29E"/><circle cx="50" cy="40" r="5" fill="#F87171"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // UHIE (Vampire)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><rect x="30" y="20" width="40" height="30" fill="#F1F5F9"/><path d="M30 20 L 50 10 L 70 20 Z" fill="black"/><rect x="30" y="50" width="40" height="40" fill="#4C1D95"/><path d="M40 60 L 30 70 M60 60 L 70 70" fill="none" stroke="white" stroke-width="3"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // UND (Executioner)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><path d="M30 90 L 30 30 Q 50 10 70 30 L 70 90 Z" fill="#1E293B"/><path d="M45 50 L 55 60 M 55 50 L 45 60" stroke="#F87171" stroke-width="4"/></svg>`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     \cf11 \strokec11 // LIET (Spider)\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="20" fill="black"/><path d="M30 50 L 10 30 M35 40 L 15 15 M 45 35 L 35 10 M 55 35 L 65 10 M 65 40 L 85 15 M 70 50 L 90 30" stroke="black" stroke-width="5"/></svg>`\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 ]\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf11 \strokec11 // Event Listeners\cf5 \cb1 \strokec5 \
+\cb3         pdfUpload\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'change'\cf8 \strokec8 ,\cf5 \strokec5  handlePdfUpload\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         generateBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3              \cf12 \strokec12 const\cf5 \strokec5  name \cf8 \strokec8 =\cf5 \strokec5  characterNameInput\cf8 \strokec8 .\cf5 \strokec5 value\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3              \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 name\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                  characterName \cf8 \strokec8 =\cf5 \strokec5  name\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3              \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3              pdfSections \cf8 \strokec8 =\cf5 \strokec5  splitPdfText\cf8 \strokec8 (\cf5 \strokec5 document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'pdf-text-storage'\cf8 \strokec8 )?.\cf5 \strokec5 textContent \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ,\cf5 \strokec5  \cf13 \strokec13 TOTAL_LEVELS\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3              \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 pdfSections\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 >\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                  selectedAvatar \cf8 \strokec8 =\cf5 \strokec5  avatars\cf8 \strokec8 [\cf14 \strokec14 0\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3                  startGame\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3              \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                  showError\cf8 \strokec8 (\cf9 \strokec9 "Could not split the PDF text. Is the file empty or unreadable?"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3              \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         nextBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  nextQuestion\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         skipBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             playerHealth \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 min\cf8 \strokec8 (\cf13 \strokec13 MAX_PLAYER_HEALTH\cf8 \strokec8 ,\cf5 \strokec5  playerHealth \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 );\cf5 \strokec5  \cf11 \strokec11 // Heal 4 fireballs worth\cf5 \cb1 \strokec5 \
+\cb3             nextQuestion\cf8 \strokec8 ();\cf5 \strokec5  \cf11 \strokec11 // Skip to the next question\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         nextLevelBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  startLevel\cf8 \strokec8 (\cf5 \strokec5 currentLevel \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3         restartBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  location\cf8 \strokec8 .\cf5 \strokec5 reload\cf8 \strokec8 ());\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf11 \strokec11 // --- Core Functions ---\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  switchScreen\cf8 \strokec8 (\cf5 \strokec5 screen\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf13 \strokec13 Object\cf8 \strokec8 .\cf5 \strokec5 values\cf8 \strokec8 (\cf5 \strokec5 screens\cf8 \strokec8 ).\cf5 \strokec5 filter\cf8 \strokec8 (\cf5 \strokec5 s \cf8 \strokec8 =>\cf5 \strokec5  s\cf8 \strokec8 ).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 s \cf8 \strokec8 =>\cf5 \strokec5  s\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             screen\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  showError\cf8 \strokec8 (\cf5 \strokec5 message\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             errorMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  message\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             errorContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  handlePdfUpload\cf8 \strokec8 (\cf5 \strokec5 event\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  file \cf8 \strokec8 =\cf5 \strokec5  event\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 files\cf8 \strokec8 [\cf14 \strokec14 0\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 file \cf8 \strokec8 &&\cf5 \strokec5  file\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'application/pdf'\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 fileNameDisplay\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `Selected: \cf8 \strokec8 $\{\cf5 \strokec5 file\cf8 \strokec8 .\cf5 \strokec5 name\cf8 \strokec8 \}\cf9 \strokec9 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 uploadLabel\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Change PDF'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 generateBtn\cf8 \strokec8 .\cf5 \strokec5 disabled \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 statusContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 statusMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Reading PDF content...'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 errorContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 let\cf5 \strokec5  pdfText \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  reader \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 FileReader\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 reader\cf8 \strokec8 .\cf5 \strokec5 onload \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  typedarray \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Uint8Array\cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 result\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 const\cf5 \strokec5  pdf \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  pdfjsLib\cf8 \strokec8 .\cf5 \strokec5 getDocument\cf8 \strokec8 (\cf5 \strokec5 typedarray\cf8 \strokec8 ).\cf5 \strokec5 promise\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 for\cf5 \strokec5  \cf8 \strokec8 (\cf12 \strokec12 let\cf5 \strokec5  i \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ;\cf5 \strokec5  i \cf8 \strokec8 <=\cf5 \strokec5  pdf\cf8 \strokec8 .\cf5 \strokec5 numPages\cf8 \strokec8 ;\cf5 \strokec5  i\cf8 \strokec8 ++)\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             \cf12 \strokec12 const\cf5 \strokec5  page \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  pdf\cf8 \strokec8 .\cf5 \strokec5 getPage\cf8 \strokec8 (\cf5 \strokec5 i\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                             \cf12 \strokec12 const\cf5 \strokec5  textContent \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  page\cf8 \strokec8 .\cf5 \strokec5 getTextContent\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                             pdfText \cf8 \strokec8 +=\cf5 \strokec5  textContent\cf8 \strokec8 .\cf5 \strokec5 items\cf8 \strokec8 .\cf5 \strokec5 map\cf8 \strokec8 (\cf5 \strokec5 item \cf8 \strokec8 =>\cf5 \strokec5  item\cf8 \strokec8 .\cf5 \strokec5 str\cf8 \strokec8 ).\cf5 \strokec5 join\cf8 \strokec8 (\cf9 \strokec9 ' '\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                             statusMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `Reading page \cf8 \strokec8 $\{\cf5 \strokec5 i\cf8 \strokec8 \}\cf9 \strokec9  of \cf8 \strokec8 $\{\cf5 \strokec5 pdf\cf8 \strokec8 .\cf5 \strokec5 numPages\cf8 \strokec8 \}\cf9 \strokec9 ...`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                         \cf11 \strokec11 // Store text in a hidden div to pass to the next stage\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 let\cf5 \strokec5  textStorage \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'pdf-text-storage'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 textStorage\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             textStorage \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 createElement\cf8 \strokec8 (\cf9 \strokec9 'div'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                             textStorage\cf8 \strokec8 .\cf5 \strokec5 id \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'pdf-text-storage'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                             textStorage\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                             document\cf8 \strokec8 .\cf5 \strokec5 body\cf8 \strokec8 .\cf5 \strokec5 appendChild\cf8 \strokec8 (\cf5 \strokec5 textStorage\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                         textStorage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  pdfText\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cb1 \
+\cb3                         statusMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'PDF processed! Click to begin.'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         generateBtn\cf8 \strokec8 .\cf5 \strokec5 disabled \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "PDF processing error:"\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         showError\cf8 \strokec8 (\cf9 \strokec9 'Failed to read PDF. It might be corrupted or protected.'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         statusContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3                 reader\cf8 \strokec8 .\cf5 \strokec5 onerror \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "File reader error"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     showError\cf8 \strokec8 (\cf9 \strokec9 'Failed to read the file.'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     statusContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3                 reader\cf8 \strokec8 .\cf5 \strokec5 readAsArrayBuffer\cf8 \strokec8 (\cf5 \strokec5 file\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 showError\cf8 \strokec8 (\cf9 \strokec9 'Please select a valid PDF file.'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 fileNameDisplay\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'No file selected.'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 generateBtn\cf8 \strokec8 .\cf5 \strokec5 disabled \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  splitPdfText\cf8 \strokec8 (\cf5 \strokec5 text\cf8 \strokec8 ,\cf5 \strokec5  numChunks\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 text\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf5 \strokec5  \cf8 \strokec8 [];\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  chunks \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 [];\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  textLength \cf8 \strokec8 =\cf5 \strokec5  text\cf8 \strokec8 .\cf5 \strokec5 length\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  chunkSize \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 ceil\cf8 \strokec8 (\cf5 \strokec5 textLength \cf8 \strokec8 /\cf5 \strokec5  numChunks\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 for\cf5 \strokec5  \cf8 \strokec8 (\cf12 \strokec12 let\cf5 \strokec5  i \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \strokec5  i \cf8 \strokec8 <\cf5 \strokec5  textLength\cf8 \strokec8 ;\cf5 \strokec5  i \cf8 \strokec8 +=\cf5 \strokec5  chunkSize\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 chunks\cf8 \strokec8 .\cf5 \strokec5 push\cf8 \strokec8 (\cf5 \strokec5 text\cf8 \strokec8 .\cf5 \strokec5 substring\cf8 \strokec8 (\cf5 \strokec5 i\cf8 \strokec8 ,\cf5 \strokec5  i \cf8 \strokec8 +\cf5 \strokec5  chunkSize\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 return\cf5 \strokec5  chunks\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  startGame\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             playerNameEl\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  characterName\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             playerSprite\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  selectedAvatar\cf8 \strokec8 .\cf5 \strokec5 spriteSVG\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             themedMonsters \cf8 \strokec8 =\cf5 \strokec5  monsterData\cf8 \strokec8 [\cf5 \strokec5 selectedAvatar\cf8 \strokec8 .\cf5 \strokec5 theme\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             startLevel\cf8 \strokec8 (\cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  startLevel\cf8 \strokec8 (\cf5 \strokec5 level\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             currentLevel \cf8 \strokec8 =\cf5 \strokec5  level\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             currentQuestionIndex \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             monsterHealth \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 MAX_MONSTER_HEALTH\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf11 \strokec11 // Un-explode characters from previous level if they were defeated\cf5 \cb1 \strokec5 \
+\cb3             playerSprite\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'explode'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             monsterSpriteContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'explode'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             switchScreen\cf8 \strokec8 (\cf5 \strokec5 screens\cf8 \strokec8 .\cf5 \strokec5 game\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             questionContent\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             questionLoader\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             loadingLevel\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  level\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 await\cf5 \strokec5  getQuestionsForLevel\cf8 \strokec8 (\cf5 \strokec5 level\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf11 \strokec11 // Preload next level's questions\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 currentLevel \cf8 \strokec8 <\cf5 \strokec5  \cf13 \strokec13 TOTAL_LEVELS\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 preloadNextLevel\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  getQuestionsForLevel\cf8 \strokec8 (\cf5 \strokec5 level\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 questionCache\cf8 \strokec8 [\cf5 \strokec5 level\cf8 \strokec8 ])\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 log\cf8 \strokec8 (\cf9 \strokec9 `Loading level \cf8 \strokec8 $\{\cf5 \strokec5 level\cf8 \strokec8 \}\cf9 \strokec9  from cache.`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 gameQuestions \cf8 \strokec8 =\cf5 \strokec5  questionCache\cf8 \strokec8 [\cf5 \strokec5 level\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 log\cf8 \strokec8 (\cf9 \strokec9 `Generating questions for level \cf8 \strokec8 $\{\cf5 \strokec5 level\cf8 \strokec8 \}\cf9 \strokec9 .`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  questions \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  generateLevelQuestions\cf8 \strokec8 (\cf5 \strokec5 level\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 questions\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     gameQuestions \cf8 \strokec8 =\cf5 \strokec5  questions\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     questionCache\cf8 \strokec8 [\cf5 \strokec5 level\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  questions\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     showError\cf8 \strokec8 (\cf9 \strokec9 `Could not generate questions for Level \cf8 \strokec8 $\{\cf5 \strokec5 level\cf8 \strokec8 \}\cf9 \strokec9 . The quest cannot continue.`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             questionLoader\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             questionContent\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             setupMonster\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             displayQuestion\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  preloadNextLevel\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  nextLevel \cf8 \strokec8 =\cf5 \strokec5  currentLevel \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 pdfSections\cf8 \strokec8 [\cf5 \strokec5 nextLevel \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 ||\cf5 \strokec5  questionCache\cf8 \strokec8 [\cf5 \strokec5 nextLevel\cf8 \strokec8 ])\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             preloadContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             preloadText\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `PREPARING LEVEL \cf8 \strokec8 $\{\cf5 \strokec5 nextLevel\cf8 \strokec8 \}\cf9 \strokec9 ...`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             preloadBar\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 '0%'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 let\cf5 \strokec5  progress \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  interval \cf8 \strokec8 =\cf5 \strokec5  setInterval\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 progress \cf8 \strokec8 +=\cf5 \strokec5  \cf14 \strokec14 5\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 preloadBar\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf8 \strokec8 $\{\cf5 \strokec5 progress\cf8 \strokec8 \}\cf9 \strokec9 %`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 progress \cf8 \strokec8 >=\cf5 \strokec5  \cf14 \strokec14 95\cf8 \strokec8 )\cf5 \strokec5  clearInterval\cf8 \strokec8 (\cf5 \strokec5 interval\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 500\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  questions \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  generateLevelQuestions\cf8 \strokec8 (\cf5 \strokec5 nextLevel\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 questions\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 questionCache\cf8 \strokec8 [\cf5 \strokec5 nextLevel\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  questions\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 log\cf8 \strokec8 (\cf9 \strokec9 `Preloaded questions for level \cf8 \strokec8 $\{\cf5 \strokec5 nextLevel\cf8 \strokec8 \}\cf9 \strokec9 `\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             clearInterval\cf8 \strokec8 (\cf5 \strokec5 interval\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             preloadBar\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 '100%'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 preloadContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 1000\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  setupMonster\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  monsterIndex \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 min\cf8 \strokec8 (\cf5 \strokec5 currentLevel \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ,\cf5 \strokec5  themedMonsters\cf8 \strokec8 .\cf5 \strokec5 names\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             monsterNameEl\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  themedMonsters\cf8 \strokec8 .\cf5 \strokec5 names\cf8 \strokec8 [\cf5 \strokec5 monsterIndex\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             monsterSpriteEl\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  themedMonsters\cf8 \strokec8 .\cf5 \strokec5 sprites\cf8 \strokec8 [\cf5 \strokec5 monsterIndex\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  displayQuestion\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 currentQuestionIndex \cf8 \strokec8 >=\cf5 \strokec5  gameQuestions\cf8 \strokec8 .\cf5 \strokec5 length\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 log\cf8 \strokec8 (\cf9 \strokec9 "No more questions for this level."\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             feedbackContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             nextBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             skipBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             incorrectAttempts \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  q \cf8 \strokec8 =\cf5 \strokec5  gameQuestions\cf8 \strokec8 [\cf5 \strokec5 currentQuestionIndex\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             questionText\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  q\cf8 \strokec8 .\cf5 \strokec5 question\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             optionsContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             q\cf8 \strokec8 .\cf5 \strokec5 options\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 option \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  button \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 createElement\cf8 \strokec8 (\cf9 \strokec9 'button'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 button\cf8 \strokec8 .\cf5 \strokec5 className \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'btn btn-option w-full'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 button\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  option\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 button\cf8 \strokec8 .\cf5 \strokec5 onclick \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  handleAnswer\cf8 \strokec8 (\cf5 \strokec5 option\cf8 \strokec8 ,\cf5 \strokec5  q\cf8 \strokec8 .\cf5 \strokec5 correctAnswer\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 optionsContainer\cf8 \strokec8 .\cf5 \strokec5 appendChild\cf8 \strokec8 (\cf5 \strokec5 button\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3             updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  handleAnswer\cf8 \strokec8 (\cf5 \strokec5 selectedOption\cf8 \strokec8 ,\cf5 \strokec5  correctAnswer\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  isCorrect \cf8 \strokec8 =\cf5 \strokec5  selectedOption\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 ===\cf5 \strokec5  correctAnswer\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  buttons \cf8 \strokec8 =\cf5 \strokec5  optionsContainer\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 'button'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 isCorrect\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 score \cf8 \strokec8 +=\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 incorrectAttempts \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 skipBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 buttons\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 button \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     button\cf8 \strokec8 .\cf5 \strokec5 disabled \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 button\cf8 \strokec8 .\cf5 \strokec5 textContent\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 ===\cf5 \strokec5  correctAnswer\cf8 \strokec8 .\cf5 \strokec5 trim\cf8 \strokec8 ())\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         button\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'correct'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  feedbackEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 createElement\cf8 \strokec8 (\cf9 \strokec9 'div'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 feedbackEl\cf8 \strokec8 .\cf5 \strokec5 className \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `feedback correct`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackEl\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Correct! You strike the monster!'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackContainer\cf8 \strokec8 .\cf5 \strokec5 appendChild\cf8 \strokec8 (\cf5 \strokec5 feedbackEl\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  feedbackEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'show'\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3                 playerAttack\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 nextBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf11 \strokec11 // Incorrect answer logic\cf5 \cb1 \strokec5 \
+\cb3                 buttons\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 button \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 button\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 ===\cf5 \strokec5  selectedOption\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         button\cf8 \strokec8 .\cf5 \strokec5 disabled \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         button\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'incorrect'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  feedbackEl \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 createElement\cf8 \strokec8 (\cf9 \strokec9 'div'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 feedbackEl\cf8 \strokec8 .\cf5 \strokec5 className \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `feedback incorrect`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackEl\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Incorrect! The monster strikes back! Try again.'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 feedbackContainer\cf8 \strokec8 .\cf5 \strokec5 appendChild\cf8 \strokec8 (\cf5 \strokec5 feedbackEl\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  feedbackEl\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'show'\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 monsterAttack\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 incorrectAttempts\cf8 \strokec8 ++;\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 incorrectAttempts \cf8 \strokec8 >=\cf5 \strokec5  \cf14 \strokec14 4\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     skipBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  createAndAnimateProjectile\cf8 \strokec8 (\cf5 \strokec5 isPlayerAttack\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  projectile \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 createElement\cf8 \strokec8 (\cf9 \strokec9 'div'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             projectile\cf8 \strokec8 .\cf5 \strokec5 className \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'fireball'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             projectileContainer\cf8 \strokec8 .\cf5 \strokec5 appendChild\cf8 \strokec8 (\cf5 \strokec5 projectile\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 isPlayerAttack\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 projectile\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'player-fireball-animation'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 projectile\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'monster-fireball-animation'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 projectile\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 700\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  playerAttack\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             createAndAnimateProjectile\cf8 \strokec8 (\cf12 \strokec12 true\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 monsterHealth \cf8 \strokec8 -=\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 monsterSpriteContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'shake'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  monsterSpriteContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'shake'\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 500\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 monsterHealth \cf8 \strokec8 <=\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     monsterHealth \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     score \cf8 \strokec8 +=\cf5 \strokec5  \cf14 \strokec14 50\cf8 \strokec8 ;\cf5 \strokec5  \cf11 \strokec11 // Bonus for defeating monster\cf5 \cb1 \strokec5 \
+\cb3                     monsterSpriteContainer\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'explode'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     setTimeout\cf8 \strokec8 (\cf5 \strokec5 showLevelComplete\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 1000\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 600\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  monsterAttack\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             createAndAnimateProjectile\cf8 \strokec8 (\cf12 \strokec12 false\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 playerHealth \cf8 \strokec8 -=\cf5 \strokec5  \cf14 \strokec14 25\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 playerSprite\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'shake'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  playerSprite\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'shake'\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 500\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 playerHealth \cf8 \strokec8 <=\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     playerHealth \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     playerSprite\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'explode'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     setTimeout\cf8 \strokec8 (()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  showEndScreen\cf8 \strokec8 (\cf12 \strokec12 false\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 1000\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf14 \strokec14 600\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  nextQuestion\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3              currentQuestionIndex\cf8 \strokec8 ++;\cf5 \cb1 \strokec5 \
+\cb3              \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 currentQuestionIndex \cf8 \strokec8 >=\cf5 \strokec5  gameQuestions\cf8 \strokec8 .\cf5 \strokec5 length\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 showLevelComplete\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3              \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 displayQuestion\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3              \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  showLevelComplete\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             nextBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             skipBtn\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 currentLevel \cf8 \strokec8 >=\cf5 \strokec5  \cf13 \strokec13 TOTAL_LEVELS\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 showEndScreen\cf8 \strokec8 (\cf12 \strokec12 true\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             playerHealth \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 min\cf8 \strokec8 (\cf13 \strokec13 MAX_PLAYER_HEALTH\cf8 \strokec8 ,\cf5 \strokec5  playerHealth \cf8 \strokec8 +\cf5 \strokec5  \cf8 \strokec8 (\cf13 \strokec13 MAX_PLAYER_HEALTH\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 0.25\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             levelCompleteTitle\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `Level \cf8 \strokec8 $\{\cf5 \strokec5 currentLevel\cf8 \strokec8 \}\cf9 \strokec9  Complete!`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             updateUI\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             switchScreen\cf8 \strokec8 (\cf5 \strokec5 screens\cf8 \strokec8 .\cf5 \strokec5 levelComplete\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  showEndScreen\cf8 \strokec8 (\cf5 \strokec5 isVictory\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 isVictory\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 endScreen\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'victory-bg'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 endTitle\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "Quest Complete!"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 endMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "You have mastered the knowledge and vanquished all foes!"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 endScore\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 color \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 '#FBBF24'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 endScreen\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'victory-bg'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 endTitle\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "Game Over"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 endMessage\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "The monsters overwhelmed you. Study harder and try again!"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 endScore\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 color \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 '#9CA3AF'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             endScore\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  score\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             switchScreen\cf8 \strokec8 (\cf5 \strokec5 screens\cf8 \strokec8 .\cf5 \strokec5 end\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  updateUI\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             scoreDisplay\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  score\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             playerHealthBar\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf8 \strokec8 $\{(\cf5 \strokec5 playerHealth \cf8 \strokec8 /\cf5 \strokec5  \cf13 \strokec13 MAX_PLAYER_HEALTH\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 \}\cf9 \strokec9 %`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             monsterHealthBar\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 width \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf8 \strokec8 $\{(\cf5 \strokec5 monsterHealth \cf8 \strokec8 /\cf5 \strokec5  \cf13 \strokec13 MAX_MONSTER_HEALTH\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 100\cf8 \strokec8 \}\cf9 \strokec9 %`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             levelCounter\cf8 \strokec8 .\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `Level: \cf8 \strokec8 $\{\cf5 \strokec5 currentLevel\cf8 \strokec8 \}\cf9 \strokec9  | Question: \cf8 \strokec8 $\{\cf5 \strokec5 currentQuestionIndex \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 \}\cf9 \strokec9  / \cf8 \strokec8 $\{\cf5 \strokec5 gameQuestions\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 10\cf8 \strokec8 \}\cf9 \strokec9 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  generateLevelQuestions\cf8 \strokec8 (\cf5 \strokec5 level\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  sectionText \cf8 \strokec8 =\cf5 \strokec5  pdfSections\cf8 \strokec8 [\cf5 \strokec5 level \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 sectionText\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 showError\cf8 \strokec8 (\cf9 \strokec9 `Could not find text for level \cf8 \strokec8 $\{\cf5 \strokec5 level\cf8 \strokec8 \}\cf9 \strokec9 .`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  systemPrompt \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `You are an expert educator. Generate exactly 10 high-quality, unique multiple-choice questions based *only* on the provided text for this section. Adhere strictly to the following rules: \cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9 1. Each question must have exactly four options.\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9 2. One option must be the undeniably correct answer based *solely* on the provided text.\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9 3. The other three options must be plausible but incorrect distractors.\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9 4. Your entire output MUST be a valid JSON array of objects, with no other text or explanation.`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  userQuery \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `Text section: """\cf8 \strokec8 $\{\cf5 \strokec5 sectionText\cf8 \strokec8 \}\cf9 \strokec9 """`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  apiKey \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ""\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  apiUrl \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=\cf8 \strokec8 $\{\cf5 \strokec5 apiKey\cf8 \strokec8 \}\cf9 \strokec9 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  payload \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 contents\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  parts\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  text\cf8 \strokec8 :\cf5 \strokec5  userQuery \cf8 \strokec8 \}]\cf5 \strokec5  \cf8 \strokec8 \}],\cf5 \cb1 \strokec5 \
+\cb3                 systemInstruction\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  parts\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \strokec5  text\cf8 \strokec8 :\cf5 \strokec5  systemPrompt \cf8 \strokec8 \}]\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                 generationConfig\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     responseMimeType\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "application/json"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     responseSchema\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "ARRAY"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         items\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "OBJECT"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                             properties\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                                 \cf9 \strokec9 "question"\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf9 \strokec9 "type"\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "STRING"\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                                 \cf9 \strokec9 "options"\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                                     \cf9 \strokec9 "type"\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "ARRAY"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                                     \cf9 \strokec9 "items"\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf9 \strokec9 "type"\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "STRING"\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                                 \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                                 \cf9 \strokec9 "correctAnswer"\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf9 \strokec9 "type"\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "STRING"\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                             \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                             required\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\cf9 \strokec9 "question"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "options"\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 "correctAnswer"\cf8 \strokec8 ]\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 let\cf5 \strokec5  attempts \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  maxAttempts \cf8 \strokec8 =\cf5 \strokec5  \cf14 \strokec14 3\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 while\cf8 \strokec8 (\cf5 \strokec5 attempts \cf8 \strokec8 <\cf5 \strokec5  maxAttempts\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  response \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  fetch\cf8 \strokec8 (\cf5 \strokec5 apiUrl\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         method\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'POST'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         headers\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf9 \strokec9 'Content-Type'\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'application/json'\cf5 \strokec5  \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                         body\cf8 \strokec8 :\cf5 \strokec5  \cf13 \strokec13 JSON\cf8 \strokec8 .\cf5 \strokec5 stringify\cf8 \strokec8 (\cf5 \strokec5 payload\cf8 \strokec8 )\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 response\cf8 \strokec8 .\cf5 \strokec5 ok\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 throw\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Error\cf8 \strokec8 (\cf9 \strokec9 `API request failed with status \cf8 \strokec8 $\{\cf5 \strokec5 response\cf8 \strokec8 .\cf5 \strokec5 status\cf8 \strokec8 \}\cf9 \strokec9 `\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  result \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  response\cf8 \strokec8 .\cf5 \strokec5 json\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  jsonText \cf8 \strokec8 =\cf5 \strokec5  result\cf8 \strokec8 .\cf5 \strokec5 candidates\cf8 \strokec8 ?.[\cf14 \strokec14 0\cf8 \strokec8 ]?.\cf5 \strokec5 content\cf8 \strokec8 ?.\cf5 \strokec5 parts\cf8 \strokec8 ?.[\cf14 \strokec14 0\cf8 \strokec8 ]?.\cf5 \strokec5 text\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 jsonText\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 const\cf5 \strokec5  parsedJson \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 JSON\cf8 \strokec8 .\cf5 \strokec5 parse\cf8 \strokec8 (\cf5 \strokec5 jsonText\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 if\cf8 \strokec8 (\cf13 \strokec13 Array\cf8 \strokec8 .\cf5 \strokec5 isArray\cf8 \strokec8 (\cf5 \strokec5 parsedJson\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 &&\cf5 \strokec5  parsedJson\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 >\cf5 \strokec5  \cf14 \strokec14 0\cf5 \strokec5  \cf8 \strokec8 &&\cf5 \strokec5  parsedJson\cf8 \strokec8 .\cf5 \strokec5 every\cf8 \strokec8 (\cf5 \strokec5 q \cf8 \strokec8 =>\cf5 \strokec5  q\cf8 \strokec8 .\cf5 \strokec5 question \cf8 \strokec8 &&\cf5 \strokec5  \cf13 \strokec13 Array\cf8 \strokec8 .\cf5 \strokec5 isArray\cf8 \strokec8 (\cf5 \strokec5 q\cf8 \strokec8 .\cf5 \strokec5 options\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 &&\cf5 \strokec5  q\cf8 \strokec8 .\cf5 \strokec5 options\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 ===\cf5 \strokec5  \cf14 \strokec14 4\cf5 \strokec5  \cf8 \strokec8 &&\cf5 \strokec5  q\cf8 \strokec8 .\cf5 \strokec5 correctAnswer\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                              \cf12 \strokec12 return\cf5 \strokec5  parsedJson\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                             \cf12 \strokec12 throw\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Error\cf8 \strokec8 (\cf9 \strokec9 "Received invalid JSON structure from API."\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         \cf12 \strokec12 throw\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Error\cf8 \strokec8 (\cf9 \strokec9 "No content received from API."\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 `Attempt \cf8 \strokec8 $\{\cf5 \strokec5 attempts \cf8 \strokec8 +\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 \}\cf9 \strokec9  failed:`\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     attempts\cf8 \strokec8 ++;\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf8 \strokec8 (\cf5 \strokec5 attempts \cf8 \strokec8 >=\cf5 \strokec5  maxAttempts\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                          showError\cf8 \strokec8 (\cf9 \strokec9 `Failed to generate questions after \cf8 \strokec8 $\{\cf5 \strokec5 maxAttempts\cf8 \strokec8 \}\cf9 \strokec9  attempts. Please try again.`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                          \cf12 \strokec12 return\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Promise\cf8 \strokec8 (\cf5 \strokec5 res \cf8 \strokec8 =>\cf5 \strokec5  setTimeout\cf8 \strokec8 (\cf5 \strokec5 res\cf8 \strokec8 ,\cf5 \strokec5  \cf14 \strokec14 1000\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf13 \strokec13 Math\cf8 \strokec8 .\cf5 \strokec5 pow\cf8 \strokec8 (\cf14 \strokec14 2\cf8 \strokec8 ,\cf5 \strokec5  attempts\cf8 \strokec8 )));\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 return\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 html\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\
+\
+}
